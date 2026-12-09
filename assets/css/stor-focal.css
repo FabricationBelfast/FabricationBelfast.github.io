@@ -1,0 +1,159 @@
+/* Scoped to the Stór Focal game so nothing leaks into Chirpy/Bootstrap. */
+.stor-focal {
+  max-width: 600px;
+  margin: 1rem auto 3rem;
+  text-align: center;
+}
+
+.stor-focal .game-box {
+  border: 1px solid #14181f;
+  background-color: #c5cae9;
+  color: #14181f;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  padding: 1rem 1rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.stor-focal .game-box p {
+  color: #14181f;
+}
+
+.stor-focal .focail-fheicte {
+  margin: 0.25rem 0 1.5rem;
+  font-size: 0.9rem;
+}
+
+.stor-focal .ceist-fhocal {
+  font-size: 2em;
+  font-weight: bold;
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+  overflow-wrap: break-word;
+}
+
+.stor-focal .treoir {
+  margin: 0 0 2rem;
+}
+
+.stor-focal .cnaipe-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10%;
+}
+
+.stor-focal .cnaipe {
+  background-color: #fff;
+  color: #14181f;
+  border: 1px solid #14181f;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  font: inherit;
+  padding: 10px 20px;
+}
+
+.stor-focal .cnaipe:hover {
+  background-color: #e8eaf6;
+}
+
+.stor-focal .cnaipe:focus-visible {
+  outline: 3px solid #1a237e;
+  outline-offset: 2px;
+}
+
+.stor-focal .cnaipe--tuigim:hover {
+  background-color: #77dd77;
+}
+
+.stor-focal .cnaipe--ni-thuigim:hover {
+  background-color: #ff6961;
+}
+
+.stor-focal .ag-riomh {
+  display: flex;
+  justify-content: center;
+  padding: 2.5rem 0;
+}
+
+.stor-focal .ag-riomh[hidden] {
+  display: none;
+}
+
+.stor-focal .ag-lodail {
+  width: 2rem;
+  height: 2rem;
+  border: 4px solid rgba(20, 24, 31, 0.2);
+  border-top-color: #1a237e;
+  border-radius: 50%;
+  animation: sf-spin 1s linear infinite;
+}
+
+@keyframes sf-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.stor-focal .toradh {
+  margin-bottom: 0;
+}
+
+.stor-focal .uimhir-thoradh {
+  font-size: 2em;
+  font-weight: bold;
+  margin: 0 0 1rem;
+}
+
+.stor-focal .clogchuar {
+  position: relative;
+  max-width: 391px;
+  aspect-ratio: 391 / 191;
+  margin: 0 auto 1.5rem;
+}
+
+.stor-focal .clogchuar img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Chirpy wraps post images in a lightbox link. Keep the stack aligned and
+   leave the decorative overlay non-interactive. */
+.stor-focal .clogchuar > a {
+  display: block;
+}
+
+.stor-focal .clogchuar > a:last-child {
+  pointer-events: none;
+}
+
+.stor-focal .clogchuar .masc {
+  position: absolute;
+  inset: 0;
+}
+
+.stor-focal .bosca-teacs {
+  display: flex;
+  justify-content: space-around;
+  gap: 0.5rem;
+}
+
+.stor-focal .paiste {
+  flex: 1;
+}
+
+.stor-focal .imeall {
+  max-width: 20%;
+  font-weight: 800;
+}
+
+.stor-focal #sf-ceatadan {
+  color: #1e4d18;
+  font-weight: 600;
+}
+
+.stor-focal .earraid {
+  padding: 1.5rem;
+}
